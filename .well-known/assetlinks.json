@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.liturgi",
+      "sha256_cert_fingerprints": [
+        "B9:F9:0D:E6:6E:B9:15:94:6C:47:AE:A7:3C:11:EF:7C:1E:3E:40:47:AE:EA:EB:C3:90:3A:E2:02:20:4D:0D:38"
+      ]
+    }
+  }
+]
